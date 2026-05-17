@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <title>ADIDAS - Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section id="header">
+        <a href="index.html"><img src="img/logo.png" class="logo" alt="Adidas"></a>
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li id="lg-bag">
+                    <a href="cart.html">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span id="cart-count">0</span>
+                    </a>
+                </li>
+                <a href="#" id="close"><i class="fa-solid fa-xmark"></i></a>
+            </ul>
+        </div>
+        <div id="mobile">
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            <i id="bar" class="fas fa-outdent"></i>
+        </div>
+    </section>
+
+    <section id="product1" class="section-p1">
+        <h2>Sản Phẩm Nổi Bật</h2>
+        <p>Bộ Sưu Tập Mới Nhất Từ Adidas</p>
+
+        <div class="pro-container">
+            <div class="pro">
+                <div class="pro-img" onclick="window.location.href='details.html?id=0';">
+                    <img src="img/products/duc.jpg" alt="">
+                </div>
+                <div class="des">
+                    <h5>Áo Đấu Đội Tuyển Đức 2026 - Home</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <h4>3.000.000₫</h4>
+                </div>
+                <button class="add-cart" data-id="0" data-name="Áo Đấu Đội Tuyển Đức 2026 - Home" data-price="3000000"
+                    data-image="img/products/duc.jpg">
+                    <i class="fas fa-shopping-cart cart"></i>
+                </button>
+            </div>
+        
+            <div class="pro">
+                <div class="pro-img" onclick="window.location.href='details.html?id=1';">
+                    <img src="img/products/Argentina" alt="">
+                </div>
+                <div class="des">
+                    <h5>Áo Đấu Đội Tuyển Argentina 2026 - Away</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <h4>3.000.000₫</h4>
+                </div>
+                <button class="add-cart" data-id="1" data-name="Áo Đấu Đội Tuyển Argentina 2026 - Away" data-price="3000000"
+                    data-image="img/products/Argentina">
+                    <i class="fas fa-shopping-cart cart"></i>
+                </button>
+            </div>
+        
+            <div class="pro">
+                <div class="pro-img" onclick="window.location.href='details.html?id=2';">
+                    <img src="img/products/japan" alt="">
+                </div>
+                <div class="des">
+                    <h5>Áo Đấu Đội Tuyển Nhật Bản 2026 - Away</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <h4>3.000.000₫</h4>
+                </div>
+                <button class="add-cart" data-id="2" data-name="Áo Đấu Đội Tuyển Nhật Bản 2026 - Away" data-price="3000000"
+                    data-image="img/products/japan">
+                    <i class="fas fa-shopping-cart cart"></i>
+                </button>
+            </div>
+        
+            <div class="pro">
+                <div class="pro-img" onclick="window.location.href='details.html?id=3';">
+                    <img src="img/products/y" alt="">
+                </div>
+                <div class="des">
+                    <h5>Áo Đấu Đội Tuyển Ý 2026 - Blue Home</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <h4>2.200.000₫</h4>
+                </div>
+                <button class="add-cart" data-id="3" data-name="Áo Đấu Đội Tuyển Ý 2026 - Blue Home" data-price="2200000"
+                    data-image="img/products/y">
+                    <i class="fas fa-shopping-cart cart"></i>
+                </button>
+            </div>
+        
+            <div class="pro">
+                <div class="pro-img" onclick="window.location.href='details.html?id=4';">
+                    <img src="img/products/tbn" alt="">
+                </div>
+                <div class="des">
+                    <h5>Áo Đấu Đội Tuyển Tây Ban Nha 2026 - Home</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <h4>3.000.000₫</h4>
+                </div>
+                <button class="add-cart" data-id="4" data-name="Áo Đấu Đội Tuyển Tây Ban Nha 2026 - Home" data-price="3000000"
+                    data-image="img/products/tbn">
+                    <i class="fas fa-shopping-cart cart"></i>
+                </button>
+            </div>
+        
+            <div class="pro">
+                <div class="pro-img" onclick="window.location.href='details.html?id=5';">
+                    <img src="img/products/giay1" alt="">
+                </div>
+                <div class="des">
+                    <h5>Giày Superstar II - Cloud White</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <h4>2.400.000₫</h4>
+                </div>
+                <button class="add-cart" data-id="5" data-name="Giày Superstar II - Cloud White" data-price="2400000"
+                    data-image="img/products/giay1">
+                    <i class="fas fa-shopping-cart cart"></i>
+                </button>
+            </div>
+        
+            <div class="pro">
+                <div class="pro-img" onclick="window.location.href='details.html?id=6';">
+                    <img src="img/products/giay2" alt="">
+                </div>
+                <div class="des">
+                    <h5>Giày Superstar II - Core Black</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <h4>2.400.000₫</h4>
+                </div>
+                <button class="add-cart" data-id="6" data-name="Giày Superstar II - Core Black" data-price="2400000"
+                    data-image="img/products/giay2">
+                    <i class="fas fa-shopping-cart cart"></i>
+                </button>
+            </div>
+        
+            <div class="pro">
+                <div class="pro-img" onclick="window.location.href='details.html?id=7';">
+                    <img src="img/products/mexico" alt="">
+                </div>
+                <div class="des">
+                    <h5>Áo Đấu Đội Tuyển Mexico 26 - Home</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <h4>2.500.000₫</h4>
+                </div>
+                <button class="add-cart" data-id="7" data-name="Áo Đấu Đội Tuyển Mexico 26 - Home" data-price="2500000"
+                    data-image="img/products/mexico">
+                    <i class="fas fa-shopping-cart cart"></i>
+                </button>
+            </div>
+        </div>
+
+    <section id="pagination" class="section-p1">
+        <a href="#">1</a>
+        <a href="#">2</a>
+        <a href="#"><i class="fas fa-long-arrow-alt-right"></i></a>
+    </section>
+    <section id="banner3" class="section-p1">
+        <div class="banner-box">
+            <h2>XUÂN HÈ 2026</h2>
+            <h3>BỘ SƯU TẬP QUẦN ÁO SẮP RA MẮT</h3>
+        </div>
+    
+        <div class="banner-box banner-box2">
+            <h2>THU ĐÔNG 2025</h2>
+            <h3>GIẢM GIÁ LÊN ĐẾN 50%</h3>
+        </div>
+    
+        <div class="banner-box banner-box3">
+            <h2>BST GIÀY MỚI</h2>
+            <h3>ĐÃ CHÍNH THỨC RA MẮT</h3>
+        </div>
+    </section>
+    <!-- footer -->
+    <footer class="section-p1">
+        <section id="newsletter" class="section-p1">
+            <div class="newstext">
+                <h4>Đăng Ký Để Nhận Ưu Đãi</h4>
+                <p>Nhận thông tin qua Email về cửa hàng mới nhất và các <span>ưu đãi đặc biệt.</span></p>
+            </div>
+            <div class="form">
+                <input type="text" placeholder="Địa chỉ Email của bạn">
+                <button class="normal">Đăng ký</button>
+            </div>
+        </section>
+    
+        <div class="footer-container">
+            <div class="col">
+                <img class="logo" src="img/logo.png" alt="Logo">
+                <h4>Thông Tin Liên Hệ</h4>
+                <p><strong>Địa chỉ: </strong> Cam Ranh, Khanh Hoa</p>
+                <p><strong>Số điện thoại: </strong> +84 961 057 426</p>
+                <p><strong>Giờ: </strong> 07:00 - 17:00, Mon - Sat</p>
+                <div class="follow">
+                    <h4>Theo chúng tôi</h4>
+                    <div class="icon">
+                        <a href="https://www.facebook.com/lai.phong.497558/" target="_blank"><i
+                                class="fab fa-facebook-f fa-2x"></i></a>
+                        <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter fa-2x"></i></a>
+                        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram fa-2x"></i></a>
+                        <a href="https://pinterest.com" target="_blank"><i class="fab fa-pinterest-p fa-2x"></i></a>
+                        <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube fa-2x"></i></a>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="col">
+                <h4>Liên Hệ</h4>
+                <a href="#">Về chúng tôi</a>
+                <a href="#">Thông tin giao hàng</a>
+                <a href="#">Chính sách bảo mật</a>
+                <a href="#">Điều khoản & Điều kiện</a>
+                <a href="#">Liên hệ chúng tôi</a>
+            </div>
+    
+            <div class="col">
+                <h4>Tài khoản của tôi</h4>
+                <a href="#">Đăng nhập</a>
+                <a href="#">Xem giỏ hàng</a>
+                <a href="#">Sản phẩm yêu thích</a>
+                <a href="#">Theo dõi đơn hàng của tôi</a>
+                <a href="#">Cứu giúp</a>
+            </div>
+    
+            <div class="col install">
+                <h4>Tải Ứng Dụng</h4>
+                <p>Từ App Store hay Google Play</p>
+                <div class="row">
+                    <img src="img/pay/app.jpg" alt="App Store">
+                    <img src="img/pay/play.jpg" alt="Google Play">
+                </div>
+                <p>Cổng thanh toán an toàn</p>
+                <img src="img/pay/pay.png" alt="Payment">
+            </div>
+        </div>
+    
+        <div class="copyright">
+            <p>DESIGNED BY LAI PHONG</p>
+        </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

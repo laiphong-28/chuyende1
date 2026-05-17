@@ -1,0 +1,1507 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Spartan', sans-serif;
+}
+h1 {
+  font-size: 50px;
+  line-height: 64px;
+  color: black;
+}
+
+h2 {
+  font-size: 40px;
+  line-height: 64px;
+  color: black;
+}
+
+h4 {
+  font-size: 30px;
+  color: black;
+}
+p {
+  font-size: 25px;
+  color:#000000;
+}
+
+.section-p1 {
+  padding: 40px 80px;
+}
+
+.section-m1 {
+  margin: 40px 0;
+}
+.logo {
+    width: 100px;
+    height: auto;
+    display: block;
+}
+
+button.normal {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 15px 30px;
+  color: #000;
+  background-color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: 0.2s;
+}
+body{
+    width: 100%;
+}
+/* Header */
+#header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 80px;
+    background: #fff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    left: 0;
+}
+
+#navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#navbar li {
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+}
+
+#navbar li a {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+    color: #1a1a1a;
+    transition: 0.3s ease;
+}
+
+#navbar li a:hover,
+#navbar li a.active {
+    color: #D0011B;
+}
+
+#navbar li a.active::after,
+#navbar li a:hover::after {
+    content: "";
+    width: 60%;
+    height: 2px;
+    background: #D0011B;
+    position: absolute;
+    bottom: -4px;
+    left: 20%;
+}
+
+#mobile {
+    display: none;
+    align-items: center;
+}
+
+#close {
+    display: none;
+}
+
+@media (max-width: 799px) {
+    #navbar {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        position: fixed;
+        top: 0;
+        right: -300px;
+        height: 100vh;
+        width: 300px;
+        background-color: #f9f9f9;
+        box-shadow: 0 40px 60px rgba(0, 0, 0, 0.1);
+        padding: 80px 0 0 30px;
+        transition: 0.3s;
+    }
+
+    #navbar.active {
+        right: 0px;
+    }
+
+    #navbar li {
+        margin-bottom: 25px;
+    }
+
+    #mobile {
+        display: flex;
+    }
+
+    #mobile i {
+        color: #1a1a1a;
+        font-size: 24px;
+        padding-left: 20px;
+        cursor: pointer;
+    }
+
+    #lg-bag {
+        display: none;
+    }
+
+    #close {
+        display: initial;
+        position: absolute;
+        top: 30px;
+        left: 30px;
+        color: #222;
+        font-size: 24px;
+    }
+}
+
+#hero {
+    background-image: url("img/hero4.png");
+    height: 90vh;
+    width: 100%;
+    background-size: cover;
+    background-position: top 25% right 0;
+    padding: 0 80px;
+    display: flex; 
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+#hero h1 {
+    color: black;
+}
+
+#hero h4 {
+    color: black;
+}
+
+#hero p {
+    color: #000000;
+    margin-bottom: 40px;
+}
+#hero button {
+    font-size: 20px;
+    font-weight: 800;
+    padding: 20px 60px;
+    color: #000;
+    background-color: #fff;
+    border: 2px solid #000;
+    cursor: pointer;
+    position: relative;
+    transition: 0.2s ease;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    box-shadow: 6px 6px 0px 0px #000; 
+}
+
+/* Hiệu ứng khi di chuột vào (Hover) */
+#hero button:hover {
+    color: #000;
+    background-color: #000;
+    color: #fff; /* Chữ trắng */
+    box-shadow: 3px 3px 0px 0px #000; /* Bóng thu nhỏ lại */
+    transform: translate(3px, 3px); /* Nút dịch chuyển lún xuống */
+}
+
+/* Hiệu ứng khi click chuột (Active) - Tăng kích thước lún */
+#hero button:active {
+    box-shadow: 0px 0px 0px 0px #000;
+    transform: translate(6px, 6px);
+}
+#hero button .arrow {
+    display: inline-block;
+    transition: 0.3s ease; /* Thêm hiệu ứng cho mũi tên */
+}
+
+#hero button:hover .arrow {
+    transform: translateX(8px); /* N mũi tên chạy ra một chút khi hover */
+}
+#services-bar {
+    display: flex;
+    justify-content: space-between; /* Dàn đều 4 cột ra 2 bên */
+    align-items: flex-start; /* Căn lề trên */
+    flex-wrap: wrap; /* Tự động xuống dòng trên thiết bị nhỏ */
+    background-color: #fff;
+    padding: 40px 80px; /* Thêm padding cho rộng rãi */
+    border-bottom: 1px solid #ffffff; /* Đường kẻ mỏng ở dưới */
+}
+
+.service-item {
+    display: flex;
+    align-items: flex-start; /* Căn lề trên cho ảnh và chữ */
+    gap: 20px; /* Khoảng cách giữa ảnh icon và chữ */
+    width: 23%; /* Mỗi cột chiếm gần 1/4 độ rộng */
+    min-width: 260px; /* Độ rộng tối thiểu để không bị quá hẹp */
+    margin-bottom: 20px;
+}
+
+/* Chỉnh kích thước hình ảnh icon */
+.service-item .service-img {
+    width: 60px; /* Chiều rộng của ảnh icon - Tùy chỉnh theo ảnh của bạn */
+    height: auto; /* Chiều cao tự động để giữ tỷ lệ ảnh */
+    margin-top: 5px; /* Đẩy ảnh xuống một chút cho cân với dòng đầu tiên */
+}
+
+/* Chỉnh tiêu đề in đậm */
+.service-item .service-text h6 {
+    font-size: 16px; /* Kích thước chữ tiêu đề */
+    font-weight: 700; /* In đậm */
+    color: #000;
+    margin-bottom: 8px; /* Khoảng cách giữa tiêu đề và đoạn văn */
+}
+
+/* Chỉnh chữ mô tả nhỏ gọn lại */
+.service-item .service-text p {
+    font-size: 14px; /* Kích thước chữ mô tả */
+    color: #444; /* Màu chữ xám đen cho dễ đọc */
+    line-height: 1.5; /* Độ cao dòng */
+    margin: 0;
+}
+#product-slider {
+    text-align: center;                 /* Căn giữa tiêu đề H2 và P ở đầu section */
+}
+.slider-wrapper {
+    overflow-x: auto;                   /* Tạo thanh cuộn ngang khi nội dung tràn ra */
+    scroll-behavior: smooth;            /* Giúp hiệu ứng cuộn mượt mà hơn khi dùng script */
+    padding: 20px 0;                    /* Khoảng cách trên dưới để không bị dính vào tiêu đề */
+    cursor: grab;                       /* Đổi con trỏ chuột thành hình bàn tay để nắm kéo */
+    user-select: none;                  /* Ngăn người dùng bôi đen văn bản khi đang thực hiện thao tác kéo */
+}
+
+/* Ẩn thanh cuộn mặc định và thay bằng thanh cuộn tùy chỉnh */
+.slider-wrapper::-webkit-scrollbar {
+    height: 5px;                        /* Độ dày của thanh cuộn ngang */
+}
+.slider-wrapper::-webkit-scrollbar-thumb {
+    background: #000;                   /* Màu của thanh kéo (màu đen) */
+    border-radius: 10px;                /* Bo tròn hai đầu thanh kéo */
+}
+
+.slider-wrapper .pro-container {
+    display: flex;                      /* Kích hoạt Flexbox để các sản phẩm nằm trên một hàng ngang */
+    justify-content: flex-start;        /* Căn các sản phẩm bắt đầu từ phía bên trái */
+    flex-wrap: nowrap;                  /* Quan trọng: Ngăn các sản phẩm tự động nhảy xuống hàng dưới */
+    gap: 20px;                          /* Khoảng cách đều nhau giữa các ô sản phẩm */
+}
+
+.slider-wrapper .pro {
+    min-width: 280px;                   /* Độ rộng tối thiểu của mỗi ô (đảm bảo không bị bóp nhỏ) */
+    border: 1px solid #eee;             /* Đường viền xám nhạt bao quanh ô sản phẩm */
+    padding: 10px;                      /* Khoảng cách từ viền vào nội dung bên trong */
+    transition: 0.3s;                   /* Thời gian hiệu ứng khi di chuột vào (hover) */
+    text-align: left;                   /* Căn lề trái cho tên và giá tiền */
+    position: relative;                 /* Làm gốc tọa độ cho các thành phần con dùng absolute (như trái tim) */
+    display: flex;                      /* Dùng flex để các phần tử con có thể giãn đều */
+    flex-direction: column;             /* Sắp xếp nội dung bên trong theo chiều dọc */
+}
+
+/* KHUNG ẢNH CỐ ĐỊNH - Giúp tất cả ảnh bằng nhau */
+.slider-wrapper .pro .pro-img {
+    width: 100%;                        /* Khung ảnh rộng bằng 100% ô chứa */
+    height: 380px;                      /* Cố định chiều cao: Đây là mấu chốt để các ảnh bằng nhau */
+    overflow: hidden;                   /* Ẩn phần ảnh bị thừa ra ngoài khung 380px */
+    background-color: #f5f5f5;          /* Màu nền hiện lên khi ảnh chưa kịp tải xong */
+    margin-bottom: 15px;                /* Khoảng cách từ ảnh xuống phần giá tiền */
+}
+
+.slider-wrapper .pro .pro-img img {
+    width: 100%;                        /* Ảnh rộng 100% khung hình */
+    height: 100%;                       /* Ảnh cao 100% khung hình */
+    object-fit: cover;                  /* Cắt và lấp đầy khung: Giúp ảnh không bị móp hay kéo dãn */
+    object-position: top center;        /* Ưu tiên lấy phần trên của ảnh (phần cổ áo) */
+    transition: 0.5s ease;              /* Hiệu ứng chuyển cảnh cho ảnh */
+}
+
+/* Hiệu ứng zoom khi hover vào ô sản phẩm */
+.slider-wrapper .pro:hover .pro-img img {
+    transform: scale(1.05);             /* Phóng to ảnh thêm 5% khi di chuột vào */
+}
+
+/* Thông tin giá và tên */
+.pro .des {
+    flex-grow: 1;                       /* Cho phép phần mô tả tự giãn để lấp đầy khoảng trống */
+}
+
+.pro .des h4 {
+    font-size: 16px;                    /* Kích thước chữ giá tiền */
+    font-weight: 700;                   /* In đậm giá tiền */
+    margin: 5px 0;                      /* Khoảng cách trên dưới của giá */
+}
+
+.pro .des h5 {
+    font-size: 14px;                    /* Kích thước chữ tên sản phẩm */
+    color: #222;                        /* Màu chữ đen xám */
+    line-height: 1.4;                   /* Độ giãn dòng cho dễ đọc */
+    height: 40px;                       /* Cố định chiều cao tiêu đề để các ô luôn bằng hàng nhau */
+    overflow: hidden;                   /* Ẩn chữ nếu tên sản phẩm quá dài */
+}
+
+.pro .des span {
+    font-size: 12px;                    /* Kích thước chữ nhỏ cho loại sản phẩm */
+    color: #888;                        /* Màu chữ xám nhạt */
+    display: block;                     /* Đưa xuống dòng riêng biệt */
+    margin-top: 5px;                    /* Khoảng cách phía trên */
+}
+
+.heart-icon {
+    position: absolute;                 /* Đặt vị trí tự do theo gốc tọa độ của thẻ .pro */
+    top: 20px;                          /* Cách mép trên 20px */
+    right: 20px;                        /* Cách mép phải 20px */
+    cursor: pointer;                    /* Hiện bàn tay khi chỉ vào trái tim */
+    z-index: 10;                        /* Đảm bảo trái tim luôn nằm trên cùng của ảnh */
+    background: rgba(255,255,255,0.8);  /* Nền trắng mờ bao quanh trái tim */
+    padding: 5px;                       /* Khoảng cách từ trái tim đến viền nền */
+    border-radius: 50%;                 /* Tạo nền hình tròn */
+}
+/* --- BANNER SLIDESHOW: SỬA LỖI MẤT ĐẦU & FIT ẢNH --- */
+
+#banner-slide {
+    width: 100%;
+    /* Tăng độ cao banner lên một chút để ảnh không bị cắt quá nhiều */
+    height: 90vh;           
+    position: relative;
+    overflow: hidden;       /* Ẩn các phần thừa */
+    background-color: #fff;
+}
+
+.slide-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.slide-item {
+    width: 100%;
+    height: 100%;
+    position: absolute;      /* Chồng các tấm ảnh lên nhau */
+    top: 0;
+    left: 0;
+    opacity: 0;              /* Mặc định ẩn */
+    animation: fadeEffect 10s infinite; /* Tổng chu kỳ 10 giây */
+}
+
+/* So le thời gian cho ảnh thứ 2 */
+.slide-item:nth-child(2) {
+    animation-delay: 5s;
+}
+
+.slide-item img {
+    width: 100%;
+    height: 100%;
+    /* 1. VẪN DÙNG COVER ĐỂ PHỦ KÍN KHUNG */
+    object-fit: cover;      
+    
+    /* 2. CHÌA KHÓA: ĐẨY ẢNH LÊN TRÊN ĐỂ HIỂN THỊ TRỌN VẸN PHẦN ĐẦU */
+    object-position: top center; 
+}
+
+/* PHẦN TEXT TỐI GIẢN - Nằm trên nền trắng/ảnh */
+.slide-text {
+    position: absolute;
+    bottom: 8%;             /* Đẩy chữ xuống góc dưới */
+    left: 60px;             /* Cách lề trái 60px */
+    color: #000;            /* Màu chữ đen để nổi bật */
+    z-index: 10;            /* Nằm trên ảnh */
+    text-align: left;
+}
+
+.slide-text h1 {
+    font-size: 70px;        /* Chữ Superstar lớn, đậm */
+    font-weight: 900;
+    text-transform: uppercase;
+    margin: 0;
+    line-height: 1;
+}
+
+.slide-text p {
+    font-size: 22px;        /* Chữ phụ mảnh */
+    font-weight: 400;
+    margin-top: 8px;
+}
+
+/* HIỆU ỨNG CHUYỂN CẢNH MỜ DẦN (FADE) */
+@keyframes fadeEffect {
+    0% { opacity: 0; }
+    10% { opacity: 1; }     /* Hiện lên hoàn toàn ở giây thứ 1 */
+    45% { opacity: 1; }     /* Giữ hiển thị */
+    55% { opacity: 0; }     /* Bắt đầu mờ dần */
+    100% { opacity: 0; }
+}
+
+/* Tối ưu cho thiết bị di động (Tùy chọn) */
+@media (max-width: 768px) {
+    #banner-slide { height: 70vh; }
+    .slide-text h1 { font-size: 45px; }
+    .slide-text { left: 30px; }
+}
+/* --- PHẦN SẢN PHẨM NỔI BẬT: FIT ẢNH & ĐỀU NHAU --- */
+
+#product1 {
+    text-align: center;
+}
+
+#product1 .pro-container {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    flex-wrap: wrap; /* Tự động xuống hàng khi nhiều sản phẩm */
+}
+
+#product1 .pro {
+    width: 23%;
+    min-width: 250px;
+    padding: 10px 12px;
+    border: 1px solid #f0f0f0;
+    border-radius: 25px;      /* Bo góc khung ngoài */
+    cursor: pointer;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.02);
+    margin: 15px 0;
+    transition: 0.2s ease;
+    position: relative;
+    background-color: #fff;
+}
+
+#product1 .pro:hover {
+    box-shadow: 20px 20px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* KHUNG ẢNH CỐ ĐỊNH CHIỀU CAO ĐỂ ĐỀU NHAU */
+#product1 .pro img {
+    width: 100%;
+    height: 280px;            /* Chiều cao cố định cho tất cả ảnh */
+    border-radius: 20px;      /* Bo góc ảnh */
+    object-fit: cover;        /* Lấp đầy khung (nếu muốn lấy toàn cảnh) */
+    /* Nếu ảnh giày bị mất mũi, bạn đổi 'cover' thành 'contain' nhé */
+    
+    object-position: center;
+    transition: 0.3s ease;
+}
+
+#product1 .pro:hover img {
+    transform: scale(1.02);    /* Hiệu ứng phóng nhẹ */
+}
+
+/* PHẦN MÔ TẢ CHỮ */
+#product1 .pro .des {
+    text-align: start;
+    padding: 10px 0;
+}
+
+#product1 .pro .des span {
+    color: #999;
+    font-size: 12px;
+}
+
+#product1 .pro .des h5 {
+    /* ... các thuộc tính khác giữ nguyên ... */
+    height: 40px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* Cho Chrome, Safari */
+    line-clamp: 2;         /* Thuộc tính tiêu chuẩn mới (Sửa lỗi này) */
+    -webkit-box-orient: vertical;
+}
+
+#product1 .pro .des .star {
+    padding-top: 5px;
+}
+
+#product1 .pro .des i {
+    font-size: 12px;
+    color: #ffc107; /* Màu vàng sao */
+}
+
+#product1 .pro .des h4 {
+    padding-top: 7px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #088178; /* Màu giá tiền */
+}
+
+/* ICON GIỎ HÀNG TRÒN GÓC DƯỚI */
+#product1 .pro .cart {
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    border-radius: 50%;
+    background-color: #e8f6ea;
+    color: #088178;
+    position: absolute;
+    bottom: 20px;
+    right: 15px;
+    text-align: center;
+    border: 1px solid #cce7d0;
+    transition: 0.3s ease;
+}
+
+#product1 .pro .cart:hover {
+    background-color: #088178;
+    color: #fff;
+}
+
+/* Tối ưu cho di động */
+@media (max-width: 768px) {
+    #product1 .pro { width: 48%; } /* Hiện 2 cột trên điện thoại */
+    #product1 .pro img { height: 200px; }
+}
+/* --- Quy tắc chung (nếu bạn chưa có) --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif; /* Hoặc font bạn đang dùng */
+}
+
+/* Class tiện ích cho section (giống trong code mẫu) */
+.section-p1 {
+    padding: 40px 80px; /* Thụt lề trên/dưới 40px, trái/phải 80px */
+}
+
+/* --- CHÍNH: Định dạng cho section #banner3 --- */
+#banner3 {
+    display: flex; /* Xếp 3 banner nằm ngang */
+    justify-content: space-between; /* Tạo khoảng cách đều giữa các banner */
+    flex-wrap: wrap; /* Tự xuống dòng trên màn hình nhỏ */
+}
+
+/* Định dạng chung cho mỗi ô banner (.banner-box) */
+#banner3 .banner-box {
+    /* Tính toán chiều rộng: (100% - khoảng cách giữa các ô) / số ô */
+    width: 30%; /* Mỗi ô chiếm khoảng 30% chiều rộng */
+    min-width: 300px; /* Chiều rộng tối thiểu để không bị quá nhỏ */
+    height: 30vh; /* Chiều cao cố định (ví dụ: 30% chiều cao màn hình) */
+    
+    /* Hình nền và vị trí */
+    background-image: url("img/banner/banner3.jpg"); /* Hình nền mặc định cho ô 1 */
+    background-size: cover; /* Ảnh phủ kín ô */
+    background-position: center; /* Căn giữa ảnh */
+    
+    /* Căn chỉnh nội dung chữ bên trong ô */
+    display: flex;
+    flex-direction: column; /* Xếp chữ theo cột dọc */
+    justify-content: center; /* Căn giữa chữ theo chiều dọc */
+    align-items: flex-start; /* Căn trái chữ theo chiều ngang */
+    
+    /* Khoảng cách chữ với viền ô và bo góc */
+    padding: 20px;
+    border-radius: 10px; /* Bo góc nhẹ */
+    margin-bottom: 20px; /* Khoảng cách dưới (khi xuống dòng) */
+}
+
+/* --- Hình nền riêng cho ô 2 và ô 3 --- */
+#banner3 .banner-box2 {
+    background-image: url("img/banner/banner2.jpg");
+}
+
+#banner3 .banner-box3 {
+    background-image: url("img/banner/banner1.jpg");
+}
+
+/* --- Định dạng chữ bên trong banner --- */
+#banner3 .banner-box h2 {
+    color: #0000ff; 
+    font-weight: 900; /* In đậm nét */
+    font-size: 22px; /* Kích thước chữ */
+    text-transform: uppercase; /* Chuyển thành chữ hoa */
+    margin-bottom: 10px; /* Khoảng cách với dòng dưới */
+}
+
+/* Tiêu đề phụ h3 (ví dụ: Bộ sưu tập...) */
+#banner3 .banner-box h3 {
+    color: #ec544e; /* Chữ màu đỏ như hình mẫu */
+    font-weight: 700; /* In đậm vừa */
+    font-size: 15px; /* Kích thước chữ phụ */
+}
+
+/* --- Tối ưu hóa cho thiết bị di động (Responsive) --- */
+@media (max-width: 768px) {
+    .section-p1 {
+        padding: 40px 30px; /* Giảm lề trái/phải trên máy tính bảng */
+    }
+    #banner3 .banner-box {
+        width: 100%; /* Trên màn hình nhỏ, mỗi ô chiếm hết chiều rộng */
+    }
+}
+/* --- Newsletter --- */
+#newsletter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: #041e42;
+    padding: 40px 80px;
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+    box-sizing: border-box;
+    margin-bottom: 40px;
+}
+#newsletter h4 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+}
+
+#newsletter p {
+    font-size: 14px;
+    font-weight: 600;
+    color: #818ea0;
+}
+
+#newsletter p span {
+    color: #ffbd27;
+}
+
+#newsletter .form {
+    display: flex;
+    width: 40%;
+    /* Độ rộng trên máy tính */
+}
+
+#newsletter input {
+    height: 3.125rem;
+    padding: 0 1.25rem;
+    font-size: 14px;
+    width: 100%;
+    border: 1px solid transparent;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+}
+
+#newsletter button {
+    background-color: #088178;
+    color: #fff;
+    white-space: nowrap;
+    border-radius: 0 4px 4px 0;
+    padding: 0 20px;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+
+/* --- Xử lý riêng cho Mobile (Dưới 799px) --- */
+@media (max-width: 799px) {
+    #newsletter {
+        padding: 40px 30px;
+        /* Thu hẹp padding hai bên */
+        flex-direction: column;
+        /* Đẩy form xuống dưới chữ */
+        align-items: flex-start;
+        /* Căn trái nội dung */
+    }
+
+    #newsletter .newstext {
+        margin-bottom: 20px;
+        /* Khoảng cách giữa chữ và ô nhập */
+    }
+
+    #newsletter .form {
+        width: 100%;
+        /* Form dài hết 100% màn hình điện thoại */
+    }
+
+    #newsletter input {
+        width: 100%;
+    }
+}
+/* --- Main Footer --- */
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+footer .col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+footer .logo {
+    margin-bottom: 30px;
+    max-width: 100px;
+}
+
+footer h4 {
+    font-size: 14px;
+    padding-bottom: 20px;
+}
+
+footer p {
+    font-size: 13px;
+    margin: 0 0 8px 0;
+}
+
+footer a {
+    font-size: 13px;
+    text-decoration: none;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+footer .follow {
+    margin-top: 20px;
+}
+
+footer .follow i {
+    color: #465b52;
+    padding-right: 4px;
+    cursor: pointer;
+}
+
+footer .install .row img {
+    border: 1px solid #088178;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+footer .copyright {
+    width: 100%;
+    text-align: center;
+    padding: 20px 0;
+}
+#pagination {
+    text-align: center;
+}
+
+#pagination a {
+    text-decoration: none;
+    background-color: #fff;
+    padding: 15px 22px;
+    border-radius: 8px;
+    /* Bo góc tròn hơn nhìn hiện đại */
+    color: #000;
+    /* Chữ màu đen theo đúng ý bạn */
+    font-weight: 700;
+    font-size: 16px;
+    margin: 0 8px;
+    transition: 0.3s ease-in-out;
+    border: 2px solid #e2e2e2;
+    display: inline-block;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    /* Đổ bóng nhẹ cho nút */
+}
+
+/* Hiệu ứng khi di chuột vào (Hover) */
+#pagination a:hover {
+    background-color: #000;
+    /* Nền chuyển sang đen */
+    color: #fff;
+    /* Chữ chuyển sang trắng */
+    transform: translateY(-5px);
+    /* Nút bay lên nhẹ khi trỏ chuột vào */
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    /* Bóng đậm hơn khi hover */
+    border-color: #000;
+}
+
+/* Biểu tượng mũi tên */
+#pagination a i {
+    font-size: 14px;
+    font-weight: 600;
+}
+/* --- CSS DÀNH RIÊNG CHO TRANG DETAILS --- */
+
+#prodetails {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+#prodetails .single-pro-image {
+    width: 40%;
+    /* Chiếm 40% màn hình bên trái */
+}
+
+/* Khung chứa ảnh chính để làm gốc cho mũi tên */
+.main-img-container {
+    position: relative;
+    width: 100%;
+}
+
+.main-img-container #MainImg {
+    width: 100%;
+    height: auto;
+    /* Để ảnh tự nhiên không bị bóp méo */
+    object-fit: contain;
+}
+
+/* Định dạng 2 nút mũi tên */
+.main-img-container i {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 25px;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 15px;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: 0.3s;
+    z-index: 10;
+}
+
+.main-img-container i:hover {
+    background: #000;
+    color: #fff;
+}
+
+.btn-prev {
+    left: 10px;
+}
+
+.btn-next {
+    right: 10px;
+}
+
+/* Nhóm ảnh nhỏ ở dưới */
+.small-img-group {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.small-img-col {
+    flex-basis: 24%;
+    cursor: pointer;
+}
+
+/* Cột nội dung bên phải */
+#prodetails .single-pro-details {
+    width: 55%;
+    padding-top: 30px;
+}
+
+#prodetails .single-pro-details h4 {
+    padding: 20px 0 10px 0;
+    font-size: 26px;
+}
+
+#prodetails .single-pro-details h2 {
+    font-size: 28px;
+    color: #D0011B;
+    /* Màu đỏ giống màu active của bạn */
+}
+
+#prodetails .single-pro-details select {
+    display: block;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #e2e2e2;
+}
+
+#prodetails .single-pro-details input {
+    width: 50px;
+    height: 40px;
+    padding-left: 10px;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+#prodetails .single-pro-details button {
+    background: #000;
+    color: #fff;
+    padding: 12px 30px;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+
+#prodetails .single-pro-details button:hover {
+    background-color: #D0011B;
+}
+
+/* --- Responsive cho Mobile --- */
+@media (max-width: 799px) {
+    #prodetails {
+        flex-direction: column;
+        /* Chuyển thành một cột dọc trên điện thoại */
+    }
+
+    #prodetails .single-pro-image {
+        width: 100%;
+    }
+
+    #prodetails .single-pro-details {
+        width: 100%;
+    }
+}
+/* Blog Section */
+#blog {
+    padding: 150px 150px 0 150px;
+}
+
+#blog .blog-box {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    position: relative;
+    padding-bottom: 90px;
+}
+
+#blog .blog-img {
+    width: 50%;
+    margin-right: 40px;
+}
+
+#blog .blog-img img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+#blog .blog-details {
+    width: 50%;
+}
+
+#blog .blog-details a {
+    text-decoration: none;
+    font-size: 11px;
+    color: #000;
+    font-weight: 700;
+    position: relative;
+    transition: 0.3s;
+}
+
+#blog .blog-details a::after {
+    content: "";
+    width: 50px;
+    height: 1px;
+    background-color: #000;
+    position: absolute;
+    top: 4px;
+    right: -60px;
+}
+
+#blog .blog-details a:hover {
+    color: #088178;
+}
+
+#blog .blog-details a:hover::after {
+    background-color: #088178;
+}
+
+#blog .blog-box h1 {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    font-size: 70px;
+    font-weight: 700;
+    color: #c9cbce;
+    z-index: -9;
+}
+
+/* Pagination */
+#pagination {
+    text-align: center;
+}
+
+#pagination a {
+    text-decoration: none;
+    background-color: #088178;
+    padding: 15px 20px;
+    border-radius: 4px;
+    color: #fff;
+    font-weight: 600;
+}
+
+#pagination a i {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Responsive cho Mobile */
+@media (max-width: 799px) {
+    #blog {
+        padding: 100px 20px 0 20px;
+    }
+
+    #blog .blog-box {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #blog .blog-img {
+        width: 100%;
+        margin-right: 0px;
+        margin-bottom: 30px;
+    }
+
+    #blog .blog-details {
+        width: 100%;
+    }
+}
+/* About Page */
+#about-head {
+    display: flex;
+    align-items: center;
+}
+
+#about-head img {
+    width: 50%;
+    height: auto;
+}
+
+#about-head div {
+    padding-left: 40px;
+}
+
+/* Video Section */
+#about-video {
+    text-align: center;
+}
+
+#about-video h1 {
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+#about-video .video {
+    width: 90%;
+    height: 100%;
+    margin: 30px auto 0 auto;
+}
+
+#about-video .video video {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+
+/* Responsive cho About */
+@media (max-width: 799px) {
+    #about-head {
+        flex-direction: column;
+    }
+
+    #about-head img {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    #about-head div {
+        padding-left: 0;
+    }
+}
+/* Contact Page */
+#contact-details {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#contact-details .details {
+    width: 40%;
+}
+
+#contact-details .details span,
+#form-details form span {
+    font-size: 12px;
+}
+
+#contact-details .details h2,
+#form-details form h2 {
+    font-size: 26px;
+    line-height: 35px;
+    padding: 20px 0;
+}
+
+#contact-details .details h3 {
+    font-size: 16px;
+    padding-bottom: 15px;
+}
+
+#contact-details .details li {
+    list-style: none;
+    display: flex;
+    padding: 10px 0;
+}
+
+#contact-details .details li i {
+    font-size: 14px;
+    padding-right: 22px;
+}
+
+#contact-details .details li p {
+    margin: 0;
+    font-size: 14px;
+}
+
+#contact-details .map {
+    width: 55%;
+    height: 400px;
+}
+
+#contact-details .map iframe {
+    width: 100%;
+    height: 100%;
+}
+
+/* Contact Form Section */
+#form-details {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px;
+    padding: 80px;
+    border: 1px solid #e1e1e1;
+}
+
+#form-details form {
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+#form-details form input,
+#form-details form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    outline: none;
+    margin-bottom: 20px;
+    border: 1px solid #e1e1e1;
+}
+
+#form-details form button {
+    background-color: #088178;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+#form-details .people div {
+    padding-bottom: 25px;
+    display: flex;
+    align-items: flex-start;
+}
+
+#form-details .people div img {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    margin-right: 15px;
+}
+
+#form-details .people div p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 25px;
+}
+
+#form-details .people div p span {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    color: #000;
+}
+
+/* Mobile Responsive */
+@media (max-width: 799px) {
+    #contact-details {
+        flex-direction: column;
+    }
+
+    #contact-details .details {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    #contact-details .map {
+        width: 100%;
+    }
+
+    #form-details {
+        padding: 40px;
+        flex-direction: column;
+    }
+
+    #form-details form {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+}
+/* --- Cart Page Styles --- */
+
+#cart {
+    overflow-x: auto;
+    padding: 80px 80px 40px 80px;
+    /* Cân đối lại khoảng cách */
+}
+
+#cart table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: auto;
+    white-space: nowrap;
+    /* Giữ tiêu đề gọn gàng */
+}
+
+#cart table thead td {
+    font-weight: 700;
+    text-transform: uppercase;
+    background-color: #f8f8f8;
+    padding: 18px 10px;
+    border-top: 1px solid #e2e9e1;
+    border-bottom: 1px solid #e2e9e1;
+}
+
+#cart table tbody td {
+    padding: 15px 10px;
+    text-align: center;
+    border-bottom: 1px solid #e2e9e1;
+    vertical-align: middle;
+}
+
+/* Định dạng hình ảnh sản phẩm trong giỏ */
+#cart table img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Căn chỉnh độ rộng từng cột */
+#cart table td:nth-child(1) {
+    width: 50px;
+}
+
+/* Cột Xóa */
+#cart table td:nth-child(2) {
+    width: 100px;
+}
+
+/* Cột Ảnh */
+#cart table td:nth-child(3) {
+    width: auto;
+    text-align: left;
+    min-width: 200px;
+    white-space: normal;
+    /* Cho phép tên sản phẩm xuống dòng */
+}
+
+#cart table td:nth-child(4) {
+    width: 150px;
+}
+
+/* Cột Giá */
+#cart table td:nth-child(5) {
+    width: 100px;
+}
+
+/* Cột Số lượng */
+#cart table td:nth-child(6) {
+    width: 150px;
+}
+
+/* Cột Tổng */
+
+#cart table td:nth-child(1) i {
+    color: #333;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#cart table td:nth-child(1) i:hover {
+    color: #ff0000;
+}
+
+#cart table input {
+    width: 50px;
+    padding: 8px;
+    outline: none;
+    border: 1px solid #e2e9e1;
+    text-align: center;
+}
+
+/* --- Cart Totals & Coupon Section --- */
+#cart-add {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 40px 80px 100px 80px;
+    gap: 40px;
+}
+
+#coupon,
+#subtotal {
+    width: 45%;
+    border: 1px solid #e2e9e1;
+    padding: 30px;
+    border-radius: 5px;
+    background-color: #fff;
+}
+
+#coupon h3,
+#subtotal h3 {
+    padding-bottom: 15px;
+    font-size: 20px;
+    border-bottom: 2px solid #088178;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+#coupon input {
+    padding: 12px 20px;
+    outline: none;
+    width: 60%;
+    border: 1px solid #e2e9e1;
+    margin-right: 10px;
+}
+
+#subtotal table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+#subtotal table td {
+    width: 50%;
+    border: 1px solid #e2e9e1;
+    padding: 12px;
+    font-size: 14px;
+}
+
+#subtotal button,
+#coupon button {
+    background-color: #088178;
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+#subtotal button:hover,
+#coupon button:hover {
+    background-color: #066a63;
+}
+
+/* --- Mobile Responsive --- */
+@media (max-width: 799px) {
+    #cart {
+        padding: 40px 20px;
+    }
+
+    #cart-add {
+        padding: 20px;
+        flex-direction: column;
+    }
+
+    #coupon,
+    #subtotal {
+        width: 100%;
+    }
+}
+/* --- HIỆU ỨNG BAY VÀO GIỎ HÀNG (RÕ RÀNG VÀ ẤN TƯỢNG HƠN) --- */
+.fly-item {
+    position: fixed;
+    z-index: 10000;
+    /* Đảm bảo nằm trên tất cả mọi thứ */
+
+    /* KÍCH THƯỚC BẮT ĐẦU RẤT LỚN (Gấp đôi bản cũ) */
+    width: 200px;
+    height: 200px;
+
+    object-fit: cover;
+    border-radius: 15px;
+    /* Bo góc hiện đại */
+
+    /* HIỆU ỨNG ĐA DẠNG ĐỂ NỔI BẬT */
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    /* Đổ bóng cực đậm */
+    border: 4px solid #fff;
+    /* Viền trắng dày */
+    outline: 2px solid #088178;
+    /* Viền xanh bên ngoài */
+
+    /* LÀM MỜ HẬU CẢNH XUNG QUANH (Chỉ hoạt động trên trình duyệt hỗ trợ) */
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+
+    /* QUỸ ĐẠO BAY: Biến đổi vị trí và độ xoay ngẫu nhiên */
+    transition: all 1.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+    /* Quỹ đạo cong tự nhiên */
+
+    transform: translateZ(0) rotate(0deg);
+    /* Bắt đầu không xoay */
+    will-change: transform, opacity;
+    /* Tối ưu hóa hiệu năng */
+    pointer-events: none;
+}
+
+/* --- HIỆU ỨNG RUNG GIỎ HÀNG (MẠNH VÀ KÉO DÀI HƠN) --- */
+@keyframes shakeCart {
+    0% {
+        transform: scale(1);
+    }
+
+    15% {
+        transform: scale(1.8) rotate(-20deg);
+    }
+
+    /* Phóng rất to */
+    30% {
+        transform: scale(1.8) rotate(20deg);
+    }
+
+    45% {
+        transform: scale(1.8) rotate(-15deg);
+    }
+
+    60% {
+        transform: scale(1.8) rotate(10deg);
+    }
+
+    75% {
+        transform: scale(1.8) rotate(-5deg);
+    }
+
+    100% {
+        transform: scale(1) rotate(0);
+    }
+}
+
+.shake {
+    animation: shakeCart 0.8s ease-in-out;
+    /* Rung lâu hơn */
+    color: #088178 !important;
+    /* Đổi màu icon */
+    filter: drop-shadow(0 0 10px rgba(8, 129, 120, 0.7));
+    /* Thêm hiệu ứng phát sáng */
+}
+#lg-bag {
+    position: relative;
+}
+
+#cart-count {
+    position: absolute;
+    top: -10px;
+    /* Đẩy số lên trên */
+    right: -12px;
+    /* Đẩy số sang phải */
+    background-color: #ff0000;
+    color: #fff;
+    font-size: 11px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    /* Làm hình tròn */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    border: 2px solid #fff;
+    /* Viền trắng cho nổi bật */
+}

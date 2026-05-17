@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <title>BLOG - ADIDAS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section id="header">
+        <a href="index.html">
+            <img src="img/logo.png" class="logo" alt="Adidas">
+        </a>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a class="active" href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li id="lg-bag">
+                    <a href="cart.html">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span id="cart-count">0</span>
+                    </a>
+                </li>
+                <a href="#" id="close"><i class="fa-solid fa-xmark"></i></a>
+            </ul>
+        </div>
+        <div id="mobile">
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            <i id="bar" class="fas fa-outdent"></i>
+        </div>
+    </section>
+
+    <section id="hero" class="blog-hero" style="background-image: url('img/banner/1.jpg'); height: 40vh;">
+        <h1>#READMORE</h1>
+        <p>Cập nhật xu hướng và công nghệ mới nhất từ Adidas</p>
+    </section>
+
+    <section id="blog" class="section-p1">
+
+        <div class="blog-page" id="page-1">
+            <div class="blog-box">
+                <div class="blog-img">
+                    <img src="img/blog/b1.jpg" alt="Adidas UltraBoost 2026">
+                </div>
+                <div class="blog-details">
+                    <h4>Siêu phẩm UltraBoost 2026 chính thức lộ diện</h4>
+                    <p>Khám phá sự kết hợp hoàn hảo giữa công nghệ hoàn trả năng lượng và vật liệu bền vững...</p>
+                    <a href="#">ĐỌC TIẾP</a>
+                </div>
+                <h1>15/01</h1>
+            </div>
+
+            <div class="blog-box">
+                <div class="blog-img">
+                    <img src="img/blog/b2.jpg" alt="World Cup 2026 Kits">
+                </div>
+                <div class="blog-details">
+                    <h4>Cận cảnh bộ sưu tập FIFA World Cup 2026™</h4>
+                    <p>Những câu chuyện đằng sau thiết kế áo đấu của các đội tuyển hàng đầu thế giới...</p>
+                    <a href="#">ĐỌC TIẾP</a>
+                </div>
+                <h1>10/02</h1>
+            </div>
+
+            <div class="blog-box">
+                <div class="blog-img">
+                    <img src="img/blog/b3.jpg" alt="Sustainability">
+                </div>
+                <div class="blog-details">
+                    <h4>Adidas và hành trình chấm dứt rác thải nhựa</h4>
+                    <p>Tìm hiểu về cam kết sử dụng 100% polyester tái chế trong các dòng sản phẩm sắp ra mắt...</p>
+                    <a href="#">ĐỌC TIẾP</a>
+                </div>
+                <h1>22/03</h1>
+            </div>
+        </div>
+
+        <div class="blog-page" id="page-2" style="display: none;">
+            <div class="blog-box">
+                <div class="blog-img">
+                    <img src="img/blog/b4.jpg" alt="Streetwear Culture">
+                </div>
+                <div class="blog-details">
+                    <h4>Phong cách Streetwear: Sự trở lại của thập niên 90</h4>
+                    <p>Tại sao các dòng Originals lại đang thống trị các sàn diễn thời trang đường phố năm nay...</p>
+                    <a href="#">ĐỌC TIẾP</a>
+                </div>
+                <h1>05/04</h1>
+            </div>
+
+            <div class="blog-box">
+                <div class="blog-img">
+                    <img src="img/blog/b5.jpg" alt="Running Tips">
+                </div>
+                <div class="blog-details">
+                    <h4>5 bí quyết chọn giày chạy bộ cho người mới</h4>
+                    <p>Hãy cùng chuyên gia Adidas chọn ra đôi giày bảo vệ đôi chân tốt nhất cho đam mê của bạn...</p>
+                    <a href="#">ĐỌC TIẾP</a>
+                </div>
+                <h1>12/05</h1>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="pagination" class="section-p1">
+        <a href="javascript:void(0)" onclick="showPage(1)">1</a>
+        <a href="javascript:void(0)" onclick="showPage(2)">2</a>
+        <a href="javascript:void(0)" onclick="showPage(2)"><i class="fa-solid fa-long-arrow-alt-right"></i></a>
+    </section>
+
+    <footer class="section-p1">
+        <section id="newsletter" class="section-p1">
+            <div class="newstext">
+                <h4>Đăng Ký Để Nhận Ưu Đãi</h4>
+                <p>Nhận thông tin qua Email về cửa hàng mới nhất và các <span>ưu đãi đặc biệt.</span></p>
+            </div>
+            <div class="form">
+                <input type="text" placeholder="Địa chỉ Email của bạn">
+                <button class="normal">Đăng ký</button>
+            </div>
+        </section>
+
+        <div class="footer-container">
+            <div class="col">
+                <img class="logo" src="img/logo.png" alt="Logo">
+                <h4>Thông Tin Liên Hệ</h4>
+                <p><strong>Địa chỉ: </strong> Cam Ranh, Khanh Hoa</p>
+                <p><strong>Số điện thoại: </strong> +84 961 057 426</p>
+                <p><strong>Giờ: </strong> 07:00 - 17:00, Mon - Sat</p>
+                <div class="follow">
+                    <h4>Theo chúng tôi</h4>
+                    <div class="icon">
+                        <a href="#"><i class="fab fa-facebook-f fa-2x"></i></a>
+                        <a href="#"><i class="fab fa-twitter fa-2x"></i></a>
+                        <a href="#"><i class="fab fa-instagram fa-2x"></i></a>
+                        <a href="#"><i class="fab fa-youtube fa-2x"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <h4>Liên Hệ</h4>
+                <a href="#">Về chúng tôi</a>
+                <a href="#">Thông tin giao hàng</a>
+                <a href="#">Chính sách bảo mật</a>
+                <a href="#">Điều khoản & Điều kiện</a>
+                <a href="#">Liên hệ chúng tôi</a>
+            </div>
+
+            <div class="col">
+                <h4>Tài khoản của tôi</h4>
+                <a href="#">Đăng nhập</a>
+                <a href="#">Xem giỏ hàng</a>
+                <a href="#">Sản phẩm yêu thích</a>
+                <a href="#">Theo dõi đơn hàng</a>
+            </div>
+
+            <div class="col install">
+                <h4>Tải Ứng Dụng</h4>
+                <p>Từ App Store hay Google Play</p>
+                <div class="row">
+                    <img src="img/pay/app.jpg" alt="App Store">
+                    <img src="img/pay/play.jpg" alt="Google Play">
+                </div>
+                <p>Cổng thanh toán an toàn</p>
+                <img src="img/pay/pay.png" alt="Payment">
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>DESIGNED BY LAI PHONG</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
